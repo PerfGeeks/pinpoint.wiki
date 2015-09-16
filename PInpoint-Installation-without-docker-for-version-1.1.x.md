@@ -1,4 +1,4 @@
-## # Two Ubuntu instaleld VM's or machines will be required one for Agent and TestaAPP and other will host Habse,Collector & Web.
+### Two Ubuntu instaleld VM's or machines will be required one for Agent and TestaAPP and other will host Habse,Collector & Web.
 
 ## Prerequisite software installation steps in both boxes 
 1. JDK 6 [Ubuntu-JDK6](http://askubuntu.com/questions/67909/how-do-i-install-oracle-jdk-6)
