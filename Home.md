@@ -1,6 +1,6 @@
-Welcome to the pinpoint wiki!
+## Welcome to the pinpoint wiki!
 
-We want to explore how open-source APM Tool can be tried in your environment instead of high cost commercial tools in the APM Space. Though we see that it can be only tried in Test/Stage environment, this forum tries to build utilities, guides, Stress Test Scenarios, Tips to tweek the settings to minimize the overheads due to the invasive agent.
+We want to explore how open-source APM Tool can be tried in your environment instead of high cost commercial tools in the APM Space. Though we see that it can be only tried in Test/Stage environment, this forum tries to build utilities, guides, Stress Test Scenarios and Tricks&Tips to tweak Config settings to minimize the overheads due to its the invasive agent and massive payload transport between agent(s) to HBASE via Collectior(s)
 
 Also this forum tries to build extra muscles to PinPoint APM in the following way:
 
