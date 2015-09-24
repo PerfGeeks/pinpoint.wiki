@@ -27,14 +27,14 @@
 4. Arcus, Memcached, Redis
 
 ##  NegativePerformanceBehaviour - CPU
-1) Long Running Loops  and each iteration , Logic creates lots of dynamic variables
-2) Long Running Loops  and each iteration , Logic does complex computing
-3) Long Running Loops  and each iteration , Logic chatty DB Calls and Each Query would be slower
-4) Huge XML Parsing using DOM Parser (Pathetic) /SAX Parser (Efficient)
-5) Huge Page Viewstate creation and sending thru HTTP GET and reading from HTTP POST
+1. Long Running Loops  and each iteration , Logic creates lots of dynamic variables
+2. Long Running Loops  and each iteration , Logic does complex computing
+3. Long Running Loops  and each iteration , Logic chatty DB Calls and Each Query would be slower
+4. Huge XML Parsing using DOM Parser (Pathetic) /SAX Parser (Efficient)
+5. Huge Page Viewstate creation and sending thru HTTP GET and reading from HTTP POST
 
 ### Negative Performance Behaviour - Memory
-1) Massive HashMap/Arraylist and each item of List will have complex Object that are  passed as "By Value" Argument to Method 
-2) Heavy Copy Constructor while init method
-3) Long Running Loops  and each iteration , Logic creates lots of heavy dynamic objects
-4) Huge XML Parsing using DOM Parser (Pathetic) /SAX Parser (Efficient)
+1. Massive HashMap/Arraylist and each item of List will have complex Object that are  passed as "By Value" Argument to Method 
+2. Heavy Copy Constructor while init method
+4. Long Running Loops  and each iteration , Logic creates lots of heavy dynamic objects
+5. Huge XML Parsing using DOM Parser (Pathetic) /SAX Parser (Efficient)
