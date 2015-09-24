@@ -3,7 +3,7 @@
 - First One for Agent and TestAPP and Second one will host HBASE, Collector & Web-APM-UI.
 ## Option 2: 1 Windows and One Ubuntu instaleld VM's or machines will be required for the following components (In-Premise):
 - Windows Box will host  Agent and TestAPP and Ubantu will host HBASE, Collector & Web-APM-UI.
-## Option 3: 1 Windows and One Cloud Hosted Ubuntu instaleld VM's or machines will be required for the following components (Cloud based /As-A-Service Model):
+## ## Option 3: 1 Windows and One Cloud Hosted Ubuntu instaleld VM's or machines will be required for the following components (Cloud based /As-A-Service Model):
 - Windows Box will host  Agent and TestAPP and Cloud based Ubantu will host HBASE, Collector & Web-APM-UI.
 
 
