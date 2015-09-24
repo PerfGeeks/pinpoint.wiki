@@ -1,4 +1,10 @@
-### Two Ubuntu instaleld VM's or machines will be required one for Agent and TestaAPP and other will host Habse,Collector & Web.
+### System Requirements ( Still we need to validate these options !)
+## Option 1: Two Ubuntu instaleld VM's or machines will be required for the following components:
+- First One for Agent and TestAPP and Second one will host HBASE, Collector & Web-APM-UI.
+## Option 2: 1 Windows and One Ubuntu instaleld VM's or machines will be required for the following components:
+- Windows Box will host  Agent and TestAPP and Ubantu will host HBASE, Collector & Web-APM-UI.
+## Option 3: 1 Windows and One Cloud Hosted Ubuntu instaleld VM's or machines will be required for the following components:
+- Windows Box will host  Agent and TestAPP and Cloud based Ubantu will host HBASE, Collector & Web-APM-UI.
 
 ## Prerequisite software installation steps in both boxes 
 1. JDK 6 [Ubuntu-JDK6](http://askubuntu.com/questions/67909/how-do-i-install-oracle-jdk-6)
@@ -36,7 +42,6 @@
 7. Start tomcat
 
 That's all there is to it.
-
 
 
 
